@@ -1,0 +1,95 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+body{
+    color: rgb(0, 0, 239);
+    
+}
+.container{
+   justify-content: center;
+    width: 1000px;
+    height: 550px;
+    background: #000000;
+    background: linear-gradient(90deg, #0a0400, #8c00ff);
+    color: #fff;
+    margin: 80px auto 0;
+    border-radius:10px ;
+    padding: 35px 35px;
+    box-shadow: 5px black;
+    justify-content: center;
+    gap: 100px;
+    box-shadow: 5px 9px 5px 10px;
+}
+h2{
+    text-align: center;
+}
+form{
+    align-content: center;
+
+    padding: 50px;
+}
+input{
+    color: white;
+    border: none;
+    display: flex;
+    outline: none;
+    padding: 10px;
+    height: 35px;
+    width:350px;
+    border-radius: 10px;
+    background: transparent;
+    border-bottom: 2px solid black;
+
+}
+button{
+    width: 100px;
+    border-radius: 10px;
+   background: #8c00ff;
+   color: white;
+}
+button:hover{
+    transition: 0.2s;
+    color: #ff0000;
+
+}
+.navlink{
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+}
+.navlink:hover{
+    font-size: large;
+    text-decoration: none;
+    color:  #8c00ff;
+}
+.top-img{
+    height:50px;
+    border-radius: 10px;
+}
+.container1{
+    height: 500px;
+    width: 500px;
+  
+   margin-left: 650px;
+   margin-top: -450px;
+
+}
+.Mainlogo{
+    height:150px;
+    
+}
+h3{
+    margin-left: -60px;
+}
+
+.success{
+    color: green;
+    font-size: 12px;
+}
+.error{
+    color: red;
+    font-size: 12px;
+}
